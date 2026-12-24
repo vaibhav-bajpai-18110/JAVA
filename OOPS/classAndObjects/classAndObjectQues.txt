@@ -1,0 +1,7 @@
+1 => what is a class?
+2 => what is an object?
+3 => Diffrence between class and object?
+4 => Can we create multiple objects from one class?          Answer => Yes
+5 => Can a class have multiple method?                       Answer => Yes
+6 => Can a class exits without object?                       Answer => Yes
+7 => Can we create an object without a refrence variable?    Answer => yes , for example new = Student (); through the refrence is not retained

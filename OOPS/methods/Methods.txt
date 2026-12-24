@@ -1,0 +1,33 @@
+Types of Methods based on return value and parameters.
+
+
+
+Methods:-
+        1=> No return, No parameters
+                ex=> void show();
+
+        2=> No return, parameters
+                ex=> void show(int a);
+                
+        3=> return, No parameters
+                ex=> int getNumber();
+
+        4=> return, parameters
+                ex=> int add(int a,int b);
+
+
+
+
+Instance method:-
+        Belong to an object and normally requires an object reference to be called.
+Static method:-
+        Belong to the class and can be called using the class name
+
+
+
+
+Important interview points:
+- Static methods can directly access static members.
+- Instance methods can access both static and instance members.
+- Static methods cannot directly access instance variables without an object reference.
+- Static methods cannot be overridden in the runtime-polymorphism sense. They are hidden.
