@@ -1,0 +1,14 @@
+Runtime polymorphism - Method overriding
+
+when a subclass provides its own implementation of an inherited instance method, it is called method overriding
+
+
+RULES OF METHOD OVERRIDING:-
+    -method name must be same
+    -parameter list must be same
+    -return type must be same or covarient
+    -access level cannot be more restrictive
+    -private method cannot be overridden
+    -final methods cannot be overridden
+    -static methods are hidden, not overridden
+    -constructors cannot be overridden
