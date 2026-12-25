@@ -1,0 +1,13 @@
+Overloading also means Compile time polymorphism 
+
+whlie multiple methods in the same class have the same name but different parameter lists it is called method overloading 
+
+
+
+RULES OF METHOD OVERLOADING
+    -method name must be same
+    -parameter list must be different
+    -different number of parameter is allowed
+    -different parameter types are allowed
+    -different parameter order is allowed
+    -changing only the return type is not sufficient

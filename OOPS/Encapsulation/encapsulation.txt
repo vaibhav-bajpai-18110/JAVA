@@ -1,0 +1,10 @@
+Encapsulation
+Definition: Encapsulation is the process of wrapping data and the methods that operate on that data into a single unit, while controlling access to the data.
+
+Simple words: Data aur methods ko ek class mein combine karna aur data access ko control karna
+
+
+
+Interview question: Is encapsulation the same as data hiding?
+
+No. Data hiding is about restricting direct access to implementation details. Encapsulation is the broader concept of bundling data and methods together, often using access control to achieve data hiding

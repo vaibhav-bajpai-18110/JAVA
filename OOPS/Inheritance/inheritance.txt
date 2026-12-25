@@ -1,0 +1,6 @@
+Interview questions
+- Why does Java not support multiple inheritance through classes?
+- What is the difference between extends and implements?
+- Can private members be inherited? They are part of the superclass state but cannot be directly accessed by the subclass.
+- Can constructors be inherited? No.
+- Can a final class be inherited? No.
